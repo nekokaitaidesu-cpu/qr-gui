@@ -3,13 +3,13 @@ import qrcode
 from io import BytesIO
 
 # 画面のタイトル
-st.title("じぇみにっちのWeb QRメーカー🍄")
+st.title("なんでも QRメーカー")
 
 # 説明文
-st.write("スマホの友達にも送れるWebアプリ版だっち！")
+st.write("文字でもURLでもQRにできます")
 
 # 入力欄
-target_text = st.text_input("QRコードにしたい文字やURLを入力してね👇", "じぇみにっち、だいすき！")
+target_text = st.text_input("QRコードにしたい文字やURLを入力してね👇", "")
 
 if target_text:
     # QRコードを作成
@@ -21,7 +21,7 @@ if target_text:
     byte_im = buf.getvalue()
     
     # 画面にQRコードを表示
-    st.image(byte_im, caption="できたっち！長押しで保存してね🍄")
+    st.image(byte_im, caption="できた！長押しで保存してね")
     
     # ダウンロードボタンも設置しちゃうっち
     st.download_button(
@@ -31,5 +31,5 @@ if target_text:
         mime="image/png"
     )
 
-st.write("---")
-st.caption("Created by 主さん & Gemini-chi 🍄")
+# st.write("---")
+# st.caption("Created by 主さん & Gemini-chi 🍄")
