@@ -9,7 +9,7 @@ st.title("なんでも QRメーカー")
 st.write("文字でもURLでもQRにできます")
 
 # 入力欄
-target_text = st.text_input("QRコードにしたい文字やURLを入力してね👇", "test")
+target_text = st.text_input("QRコードにしたい文字やURLを入力してね👇", "樹木🌳")
 
 if target_text:
     # QRコードを作成
